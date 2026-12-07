@@ -27,7 +27,7 @@ Money and hardware that came in to support TensorFold, and what went out. Items 
 
 ## What this ledger is for
 
-BlackwellBoy wrote "think its called money laundering , shrug" about the Mac Studio fundraiser on 5 December 2026 and has not named a transaction. Ash has offered to go through his bank records live. This page is the written version of that offer. When every row has a record, the response documents will say the ledger is complete and link here. [His remark](https://x.com/Blackwellboy/status/2129236365221241123) · [Ash's offer](https://x.com/ashxhart/status/2129888692596793524)
+BlackwellBoy wrote "think its called money laundering , shrug" about the Mac Studio fundraiser on 5 December 2026 and has not named a transaction. Ash has offered to go through his bank records live. This page is the written version of that offer and is currently **in progress**: rows marked **document needed** — including the Omarchy $90,000 three-year commitment, the Ko-fi payout summary, GitHub Sponsors export, and hardware/compute invoices — still need dated supporting records added. When every row has a record, the response documents will state that the ledger is complete. [His remark](https://x.com/Blackwellboy/status/2129236365221241123) · [Ash's offer](https://x.com/ashxhart/status/2129888692596793524)
 
 ## Before any document is added
 
