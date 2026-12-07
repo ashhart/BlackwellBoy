@@ -1,4 +1,8 @@
-# BlackwellBoy's public conduct and claims
+# BlackwellBoy: the racism, the abuse and the accusations, in his own words
+
+> youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out.
+
+BlackwellBoy, 5 December 2026, to a friend of Ash Hart's who had objected to being called part of a bot swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788) Everything below is his own writing, linked to the post.
 
 | Published | What he wrote | Context |
 | --- | --- | --- |
