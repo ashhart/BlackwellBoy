@@ -1,6 +1,14 @@
-# BlackwellBoy accused me of a crime. This is all he has.
+# The racism, the abuse and the accusations. BlackwellBoy, in his own words.
 
 *Ash Hart*
+
+> youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out.
+
+That is BlackwellBoy on 5 December, to a friend of mine who had objected to being called part of a bot swarm. He did not answer the objection. He read the man's nationality off his punctuation and told him that was how he smells people like him out. [His reply](https://x.com/Blackwellboy/status/2129228190736625788)
+
+It is not a one-off. 5 December, about Mia: "mia chinese spy ?" 14 October: "Not Indian though 😂". 5 October, about the whole affair: "so many things tie back to israel from our research though." February 2025, about DeepSeek: "Super smart Chinese children actually replying to you." Four nationalities, each offered as a reason to distrust someone. This is the man who has spent two months telling the local AI community who is honest. [Chinese](https://x.com/Blackwellboy/status/2129223437378064858) · [Indian](https://x.com/Blackwellboy/status/2110215293721354549) · [Israel](https://x.com/Blackwellboy/status/2107098880416665679) · [2025](https://x.com/Blackwellboy/status/1885828807182959019)
+
+Here is what he has said about me.
 
 > think its called money laundering , shrug
 
@@ -12,9 +20,7 @@ What follows is his own record. Every quote is linked to the original post. Read
 
 ## How he talks about people
 
-He uses where people come from as evidence. To a friend of mine, a Russian, who had objected to being called part of a swarm: "youre russian huh can tell by the smiley faces… thats how i can smell yall out." About Mia: "mia chinese spy ?" and "Not Indian though 😂". About the whole affair, on 5 October: "so many things tie back to israel from our research though." That is three nationalities used as evidence in two months. [Russian](https://x.com/Blackwellboy/status/2129228190736625788) · [Chinese](https://x.com/Blackwellboy/status/2129223437378064858) · [Indian](https://x.com/Blackwellboy/status/2110215293721354549) · [Israel](https://x.com/Blackwellboy/status/2107098880416665679)
-
-It is how he has talked about Mia for months. 14 October: "FTMC..FCK THAT MIA CNT." 20 October: "Stop sucking Mia's dick you pleb." 9 November: "Such a peasant. Keep sucking Mia's dick." [14 October](https://x.com/Blackwellboy/status/2110323457275936971) · [20 October](https://x.com/Blackwellboy/status/2112378512388857990) · [9 November](https://x.com/Blackwellboy/status/2119672634900357494)
+Nationality is one register. This is how he has talked about Mia for months. 14 October: "FTMC..FCK THAT MIA CNT." 20 October: "Stop sucking Mia's dick you pleb." 9 November: "Such a peasant. Keep sucking Mia's dick." [14 October](https://x.com/Blackwellboy/status/2110323457275936971) · [20 October](https://x.com/Blackwellboy/status/2112378512388857990) · [9 November](https://x.com/Blackwellboy/status/2119672634900357494)
 
 On 5 December someone proposed a livestream, him and me, same audience, evidence on the table. His reply: "Only if both bend mia over on camera." I said yes to the stream. His reply: "Like I said, only if you two are bending mia over." That is his answer to being asked to defend his claims in public. [First reply](https://x.com/Blackwellboy/status/2129245405703782614) · [My offer](https://x.com/ashxhart/status/2129247297020338407) · [Second reply](https://x.com/Blackwellboy/status/2129249255445737885)
 
