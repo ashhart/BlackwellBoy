@@ -6,6 +6,22 @@ BlackwellBoy, 5 December 2026, to a friend of Ash Hart's who had objected to bei
 
 It is not a one-off. About MiaLab: "mia chinese spy ?" and "Not Indian though 😂". About the whole affair: "so many things tie back to israel from our research though." About DeepSeek, in 2025: "Super smart Chinese children actually replying to you." Four nationalities, each offered as a reason to distrust someone. Everything below is his own writing, linked to the post. [Chinese spy](https://x.com/Blackwellboy/status/2129223437378064858) · [Not Indian](https://x.com/Blackwellboy/status/2110215293721354549) · [Israel](https://x.com/Blackwellboy/status/2107098880416665679) · [Chinese children](https://x.com/Blackwellboy/status/1885828807182959019)
 
+## His public conduct
+The review identified 63 distinct posts with a negative remark or allegation about an identifiable target in 103 selected case posts. Fourteen concern Ash, 35 concern MiaLab, and 23 concern other people or accounts, with overlap. [Post-by-post count](evidence/blackwellboy-target-counts.md) · [Verbatim record](evidence/blackwellboy-counted-posts-verbatim.md)
+
+| Published | What he wrote | Context |
+| --- | --- | --- |
+| 14 October, 10:54 | "FTMC..FCK THAT MIA CNT." | Reply to another account. [Original](https://x.com/Blackwellboy/status/2110323457275936971) |
+| 20 October, 03:00 | "Stop sucking Mia's dick you pleb 😂" | To another account. [Original](https://x.com/Blackwellboy/status/2112378512388857990) |
+| 9 November, 06:05 | "Such a peasant. Keep sucking Mia's dick." | To the same account. [Original](https://x.com/Blackwellboy/status/2119672634900357494) |
+| 5 December, 16:03 | "Only if both bend mia over on camera." | Reply to another account's proposal of a livestream with Ash. [Original](https://x.com/Blackwellboy/status/2129245405703782614) |
+| 5 December, 16:19 | "Like I said, only if you two are bending mia over." | After Ash said he would join. [Ash's offer](https://x.com/ashxhart/status/2129247297020338407) · [Original](https://x.com/Blackwellboy/status/2129249255445737885) |
+| 6 December, 14:04 | "[name], shut the fuck up." | To the software author above. [Original](https://x.com/Blackwellboy/status/2129577764638646421) |
+
+![BlackwellBoy's 14 October reply naming Mia](images/Fk-that-mia-cnt.png)
+
+On 7 December the text of all 3,173 indexed posts was retrieved and searched. The posts that show how he conducts himself are collected, verbatim and in date order, in [His conduct, in his own words](evidence/his-conduct-in-his-own-words.md). The strongest of them, abuse first:
+
 | Published | What he wrote | Context |
 | --- | --- | --- |
 | 5 December, 14:55 | "youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out." | To a friend of Ash's who had pushed back on being called part of a swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788) |
@@ -25,22 +41,6 @@ It is not a one-off. About MiaLab: "mia chinese spy ?" and "Not Indian though �
 | 7 December, 14:28 | "Open the replies on his post and click the profiles backing him. 👀 Check their history. Check their likes. Check their subs" | Posted after this repository was published, with a screenshot of a third party's paid subscriptions to Ash and MiaLab. [Original](https://x.com/Blackwellboy/status/2129946064837054539) |
 
 BlackwellBoy posts about local AI systems, benchmarks, and model builds. His website describes his work as independent AI systems testing and deployment engineering and advertises independent claim verification. This repository records his public statements about Ash Hart and MiaLab and checks them against original posts and GitHub records. Every quoted post links to its original on X. Times are UTC. [BlackwellBoy's public website](https://blackwellboy.github.io/) · [X profile](https://x.com/Blackwellboy) · [Ash Hart's response article](BlackwellBoy-response-article.md)
-
-## His public conduct
-The review identified 63 distinct posts with a negative remark or allegation about an identifiable target in 103 selected case posts. Fourteen concern Ash, 35 concern MiaLab, and 23 concern other people or accounts, with overlap. [Post-by-post count](evidence/blackwellboy-target-counts.md) · [Verbatim record](evidence/blackwellboy-counted-posts-verbatim.md)
-
-On 7 December the text of all 3,173 indexed posts was retrieved and searched. The posts that show how he conducts himself are collected, verbatim and in date order, in [His conduct, in his own words](evidence/his-conduct-in-his-own-words.md). The strongest of them, abuse first:
-
-| Published | What he wrote | Context |
-| --- | --- | --- |
-| 14 October, 10:54 | "FTMC..FCK THAT MIA CNT." | Reply to another account. [Original](https://x.com/Blackwellboy/status/2110323457275936971) |
-| 20 October, 03:00 | "Stop sucking Mia's dick you pleb 😂" | To another account. [Original](https://x.com/Blackwellboy/status/2112378512388857990) |
-| 9 November, 06:05 | "Such a peasant. Keep sucking Mia's dick." | To the same account. [Original](https://x.com/Blackwellboy/status/2119672634900357494) |
-| 5 December, 16:03 | "Only if both bend mia over on camera." | Reply to another account's proposal of a livestream with Ash. [Original](https://x.com/Blackwellboy/status/2129245405703782614) |
-| 5 December, 16:19 | "Like I said, only if you two are bending mia over." | After Ash said he would join. [Ash's offer](https://x.com/ashxhart/status/2129247297020338407) · [Original](https://x.com/Blackwellboy/status/2129249255445737885) |
-| 6 December, 14:04 | "[name], shut the fuck up." | To the software author above. [Original](https://x.com/Blackwellboy/status/2129577764638646421) |
-
-![BlackwellBoy's 14 October reply naming Mia](images/Fk-that-mia-cnt.png)
 
 ## He used TensorFold to serve BLACKFOLD
 
