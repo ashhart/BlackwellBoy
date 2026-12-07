@@ -2,6 +2,38 @@
 
 BlackwellBoy posts about local AI systems, benchmarks, and model builds. His website describes his work as independent AI systems testing and deployment engineering and advertises independent claim verification. This repository records his public statements about Ash Hart and MiaLab and checks them against original posts and GitHub records. Every quoted post links to its original on X. Times are UTC. [BlackwellBoy's public website](https://blackwellboy.github.io/) · [X profile](https://x.com/Blackwellboy) · [Ash Hart's response article](BlackwellBoy-response-article.md)
 
+## His public conduct
+
+The review identified 63 distinct posts with a negative remark or allegation about an identifiable target in 103 selected case posts. Fourteen concern Ash, 35 concern MiaLab, and 23 concern other people or accounts, with overlap. [Post-by-post count](evidence/blackwellboy-target-counts.md) · [Verbatim record](evidence/blackwellboy-counted-posts-verbatim.md)
+
+On 7 December the text of all 3,173 indexed posts was retrieved and searched. The posts that show how he conducts himself are collected, verbatim and in date order, in [His conduct, in his own words](evidence/his-conduct-in-his-own-words.md). The strongest of them, abuse first:
+
+| Published | What he wrote | Context |
+| --- | --- | --- |
+| 5 December, 14:55 | "youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out." | To a friend of Ash's who had pushed back on being called part of a swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788) |
+| 5 October, 13:21 | "so many things tie back to israel from our research though" | Reply to a third party, about MiaLab. [Original](https://x.com/Blackwellboy/status/2107098880416665679) |
+| 14 October, 11:36 | "i can get my agent to run through every single post you have defended him on, despite the overwhelming evidence of foul play. Idc if he has a vagina lmao." | Reply listing Ash and MiaLab. [Original](https://x.com/Blackwellboy/status/2110333853357461765) |
+| 5 December, 15:29 | "his next donation is a crowd fun to break blackwellboys legs hahaha" | Reply to a third party. The only threat described anywhere in the record, written by him. [Original](https://x.com/Blackwellboy/status/2129236746043023375) |
+| 5 October, 15:40 | "its funny because when i had these rzns running pkr bots they were this fucking dumb too" | Reply to a third party. [Original](https://x.com/Blackwellboy/status/2107133725754740754) |
+| 6 December, 01:39 | "Someone actually did an audit of the money discussions he had and none of it lined up I'll have to find it" | Reply to a third party, 15 hours after "money laundering". [Original](https://x.com/Blackwellboy/status/2129390355816870393) |
+| 6 December, 10:48 to 10:58 | "The concern is distorted signals. Coordinated accounts can manufacture the look of broad organic support…" | The same 48-word paragraph posted to four different accounts in ten minutes. [First](https://x.com/Blackwellboy/status/2129528426700923154) · [Fourth](https://x.com/Blackwellboy/status/2129530844620718506) |
+| 6 December, 16:13 | "need more drama posts. Ive done like 3 posts on this im pretty sure well mia ash bs etc. in total" | Reply to a third party. His account published 312 posts on the subject between 2 October and 7 December. [Original](https://x.com/Blackwellboy/status/2129610132170699236) |
+| 6 December, 16:15 | "95% of the people defending this are zombie accounst, I can be wrong" | Reply to a third party. [Original](https://x.com/Blackwellboy/status/2129610750830469358) |
+| 11 November, 08:56 | "I already called one fraud out another big one may be coming which is linked" | Reply to a third party, 24 days before the accusations against Ash. [Original](https://x.com/Blackwellboy/status/2120440567830339710) |
+| 7 December, 02:03 | "we have been monitoring all the zombie accounts pop up and taking down account names, we've flushed out so many." | Reply listing Ash. [Original](https://x.com/Blackwellboy/status/2129758790237241631) |
+| 7 December, 14:28 | "Open the replies on his post and click the profiles backing him. 👀 Check their history. Check their likes. Check their subs" | Posted after this repository was published, with a screenshot of a third party's paid subscriptions to Ash and MiaLab. [Original](https://x.com/Blackwellboy/status/2129946064837054539) |
+
+| Published | What he wrote | Context |
+| --- | --- | --- |
+| 14 October, 10:54 | "FTMC..FCK THAT MIA CNT." | Reply to another account. [Original](https://x.com/Blackwellboy/status/2110323457275936971) |
+| 20 October, 03:00 | "Stop sucking Mia's dick you pleb 😂" | To another account. [Original](https://x.com/Blackwellboy/status/2112378512388857990) |
+| 9 November, 06:05 | "Such a peasant. Keep sucking Mia's dick." | To the same account. [Original](https://x.com/Blackwellboy/status/2119672634900357494) |
+| 5 December, 16:03 | "Only if both bend mia over on camera." | Reply to another account's proposal of a livestream with Ash. [Original](https://x.com/Blackwellboy/status/2129245405703782614) |
+| 5 December, 16:19 | "Like I said, only if you two are bending mia over." | After Ash said he would join. [Ash's offer](https://x.com/ashxhart/status/2129247297020338407) · [Original](https://x.com/Blackwellboy/status/2129249255445737885) |
+| 6 December, 14:04 | "[name], shut the fuck up." | To the software author above. [Original](https://x.com/Blackwellboy/status/2129577764638646421) |
+
+![BlackwellBoy's 14 October reply naming Mia](images/Fk-that-mia-cnt.png)
+
 ## He used TensorFold to serve BLACKFOLD
 
 BLACKFOLD is the DeepSeek build he was promoting. TensorFold is Ash Hart's inference engine. [TensorFold repository](https://github.com/ashhart/TensorFold)
@@ -96,38 +128,6 @@ The 3 October and 15 October claims rest on the same Git comparison the 2 Octobe
 ## A factual claim the records contradict
 
 In his 3 December article, he wrote, "GitHub stamps the author email from whoever pushed the commit." Git writes the author into the commit when it is created, using the name and email configured on the machine that creates it. GitHub displays that field and records the push actor separately. In the repository discussed in this dispute, GitHub records a push by plotarmordev that brought a commit carrying Vincebye's author credit onto the main branch. The article's claimed batch of 50 commits remains unidentified. [Article](https://x.com/Blackwellboy/status/2128441262604697635) · [GitHub documentation](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address) · [Git documentation](https://git-scm.com/docs/git-commit) · [Push record](https://github.com/MiaAI-Lab/DeepSeek-v4-Flash-DSpark-2x-DGX-Spark/actions/runs/34475986446) · [Vincebye's commit](https://github.com/MiaAI-Lab/DeepSeek-v4-Flash-DSpark-2x-DGX-Spark/commit/985e9460ca1bd3b5558c5bb9e37492495bf0935b) · [Full GitHub check](Blackwellboy-post-review.md#github-commit-and-push-check)
-
-## His public conduct
-
-The review identified 63 distinct posts with a negative remark or allegation about an identifiable target in 103 selected case posts. Fourteen concern Ash, 35 concern MiaLab, and 23 concern other people or accounts, with overlap. [Post-by-post count](evidence/blackwellboy-target-counts.md) · [Verbatim record](evidence/blackwellboy-counted-posts-verbatim.md)
-
-| Published | What he wrote | Context |
-| --- | --- | --- |
-| 14 October, 10:54 | "FTMC..FCK THAT MIA CNT." | Reply to another account. [Original](https://x.com/Blackwellboy/status/2110323457275936971) |
-| 20 October, 03:00 | "Stop sucking Mia's dick you pleb 😂" | To another account. [Original](https://x.com/Blackwellboy/status/2112378512388857990) |
-| 9 November, 06:05 | "Such a peasant. Keep sucking Mia's dick." | To the same account. [Original](https://x.com/Blackwellboy/status/2119672634900357494) |
-| 5 December, 16:03 | "Only if both bend mia over on camera." | Reply to another account's proposal of a livestream with Ash. [Original](https://x.com/Blackwellboy/status/2129245405703782614) |
-| 5 December, 16:19 | "Like I said, only if you two are bending mia over." | After Ash said he would join. [Ash's offer](https://x.com/ashxhart/status/2129247297020338407) · [Original](https://x.com/Blackwellboy/status/2129249255445737885) |
-| 6 December, 14:04 | "[name], shut the fuck up." | To the software author above. [Original](https://x.com/Blackwellboy/status/2129577764638646421) |
-
-![BlackwellBoy's 14 October reply naming Mia](images/Fk-that-mia-cnt.png)
-
-On 7 December the text of all 3,173 indexed posts was retrieved and searched. The posts that show how he conducts himself are collected, verbatim and in date order, in [His conduct, in his own words](evidence/his-conduct-in-his-own-words.md). The strongest of them, abuse first:
-
-| Published | What he wrote | Context |
-| --- | --- | --- |
-| 5 December, 14:55 | "youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out." | To a friend of Ash's who had pushed back on being called part of a swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788) |
-| 5 October, 13:21 | "so many things tie back to israel from our research though" | Reply to a third party, about MiaLab. [Original](https://x.com/Blackwellboy/status/2107098880416665679) |
-| 14 October, 11:36 | "i can get my agent to run through every single post you have defended him on, despite the overwhelming evidence of foul play. Idc if he has a vagina lmao." | Reply listing Ash and MiaLab. [Original](https://x.com/Blackwellboy/status/2110333853357461765) |
-| 5 December, 15:29 | "his next donation is a crowd fun to break blackwellboys legs hahaha" | Reply to a third party. The only threat described anywhere in the record, written by him. [Original](https://x.com/Blackwellboy/status/2129236746043023375) |
-| 5 October, 15:40 | "its funny because when i had these rzns running pkr bots they were this fucking dumb too" | Reply to a third party. [Original](https://x.com/Blackwellboy/status/2107133725754740754) |
-| 6 December, 01:39 | "Someone actually did an audit of the money discussions he had and none of it lined up I'll have to find it" | Reply to a third party, 15 hours after "money laundering". [Original](https://x.com/Blackwellboy/status/2129390355816870393) |
-| 6 December, 10:48 to 10:58 | "The concern is distorted signals. Coordinated accounts can manufacture the look of broad organic support…" | The same 48-word paragraph posted to four different accounts in ten minutes. [First](https://x.com/Blackwellboy/status/2129528426700923154) · [Fourth](https://x.com/Blackwellboy/status/2129530844620718506) |
-| 6 December, 16:13 | "need more drama posts. Ive done like 3 posts on this im pretty sure well mia ash bs etc. in total" | Reply to a third party. His account published 312 posts on the subject between 2 October and 7 December. [Original](https://x.com/Blackwellboy/status/2129610132170699236) |
-| 6 December, 16:15 | "95% of the people defending this are zombie accounst, I can be wrong" | Reply to a third party. [Original](https://x.com/Blackwellboy/status/2129610750830469358) |
-| 11 November, 08:56 | "I already called one fraud out another big one may be coming which is linked" | Reply to a third party, 24 days before the accusations against Ash. [Original](https://x.com/Blackwellboy/status/2120440567830339710) |
-| 7 December, 02:03 | "we have been monitoring all the zombie accounts pop up and taking down account names, we've flushed out so many." | Reply listing Ash. [Original](https://x.com/Blackwellboy/status/2129758790237241631) |
-| 7 December, 14:28 | "Open the replies on his post and click the profiles backing him. 👀 Check their history. Check their likes. Check their subs" | Posted after this repository was published, with a screenshot of a third party's paid subscriptions to Ash and MiaLab. [Original](https://x.com/Blackwellboy/status/2129946064837054539) |
 
 ## The fundraiser
 
