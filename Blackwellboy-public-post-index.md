@@ -10,13 +10,13 @@ The [categorized review](Blackwellboy-post-review.md) covers 103 posts about Ash
 
 ## Coverage
 
-X showed about 14,300 posts on the profile and listed October 2012 as the join date. The profile timeline stopped loading older posts after June 2015. Some entries from a temporary browser capture could not be recovered. [X profile](https://x.com/[redacted])
+X showed about 14,300 posts on the profile and listed October 2012 as the join date. The profile timeline stopped loading older posts after June 2015. Some entries from a temporary browser capture could not be recovered. [X profile](https://x.com/Blackwellboy)
 
 During the first pass the Replies tab repeatedly returned an error, and X search returned no results for the account-wide or early-history queries. During the follow-up, targeted searches returned additional posts and replies. A later pass recorded 1,051 authored posts from the Replies tab. X returned an error after the oldest visible reply, dated `2026-10-26T10:52:01Z`. X Latest searches captured 1,023 more records and reached `2026-09-30T15:14:35Z`. The original 2 October article discussion exposed 147 authored entries, including the article post itself. [Article conversation](https://x.com/Blackwellboy/status/2106038669224333463) Older replies, deleted posts, and restricted posts remain incomplete. [Reply capture records](evidence/blackwellboy-reply-capture-2026-12-07.jsonl) [Replies tab](https://x.com/Blackwellboy/with_replies) · [X Latest search](https://x.com/search?q=from%3ABlackwellboy&f=live)
 
 | Where the saved links appeared | Posts |
 | --- | ---: |
-| [Posts tab](https://x.com/[redacted]) | 1,096 |
+| [Posts tab](https://x.com/Blackwellboy) | 1,096 |
 | [Replies tab](https://x.com/Blackwellboy/with_replies) | 2 |
 | Indexed links verified on X directly | 2 |
 | Follow-up X original | 34 |

@@ -6,7 +6,8 @@ Money and hardware that came in to support TensorFold, and what went out. Items 
 
 | Date | Source | Amount or item | Record |
 | --- | --- | --- | --- |
-| 2 to 3 November 2026 | Open-source community on X, via Ko-fi, for a Mac Studio | £24,000, raised "in under 24 hours" per the 3 November post and confirmed by Ash on 7 December. The support page shows £23,000 and is to be updated. **Still needed:** the Ko-fi payout summary and the date the fund closed. | [Support page](https://tensorfold.dev/support) · [3 November post](https://x.com/ashxhart/status/2117670643923870092) · **document needed:** Ko-fi payout summary |
+| 2 to 3 November 2026 | Open-source community on X, via Ko-fi, for a Mac Studio | £24,000, raised "in under 24 hours" per the 3 November post and listed at £24,000 on `tensorfold.dev/support` (checked 7 December). **Still needed:** the Ko-fi payout summary and the date the fund closed. | [Support page](https://tensorfold.dev/support) · [3 November post](https://x.com/ashxhart/status/2117670643923870092) · **document needed:** Ko-fi payout summary |
+| Date needed | Omarchy | $90,000 commitment over three years to support TensorFold development (publicly disclosed on the support page) | [Support page](https://tensorfold.dev/support) · **document needed:** disbursement schedule / receipts as received |
 | Date needed | A supporter named on the support page | $15,000 contributed to TensorFold | [Support page](https://tensorfold.dev/support) · **document needed:** transfer record |
 | Date needed | AMD | HP ZBook laptop with Strix Halo, and $1,000 in cloud credits (in kind) | [Support page](https://tensorfold.dev/support) |
 | Date needed | NaiveAI | API access to Naive-N0.5-Flash for development (in kind) | [Support page](https://tensorfold.dev/support) |
