@@ -2,11 +2,16 @@
 
 > youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out.
 
-BlackwellBoy, 5 December 2026, to a friend of Ash Hart's who had objected to being called part of a bot swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788) Everything below is his own writing, linked to the post.
+BlackwellBoy, 5 December 2026, to a friend of Ash Hart's who had objected to being called part of a bot swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788)
+
+It is not a one-off. About MiaLab: "mia chinese spy ?" and "Not Indian though 😂". About the whole affair: "so many things tie back to israel from our research though." About DeepSeek, in 2025: "Super smart Chinese children actually replying to you." Four nationalities, each offered as a reason to distrust someone. Everything below is his own writing, linked to the post. [Chinese spy](https://x.com/Blackwellboy/status/2129223437378064858) · [Not Indian](https://x.com/Blackwellboy/status/2110215293721354549) · [Israel](https://x.com/Blackwellboy/status/2107098880416665679) · [Chinese children](https://x.com/Blackwellboy/status/1885828807182959019)
 
 | Published | What he wrote | Context |
 | --- | --- | --- |
 | 5 December, 14:55 | "youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out." | To a friend of Ash's who had pushed back on being called part of a swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788) |
+| 5 December, 14:36 | "mia chinese spy ?" | Reply to a third party, about MiaLab. [Original](https://x.com/Blackwellboy/status/2129223437378064858) |
+| 14 October, 03:45 | "Not Indian though 😂" | Reply to a third party, about MiaLab. [Original](https://x.com/Blackwellboy/status/2110215293721354549) |
+| 1 February 2025, 23:13 | "Super smart Chinese children actually replying to you." | Post about DeepSeek. [Original](https://x.com/Blackwellboy/status/1885828807182959019) |
 | 5 October, 13:21 | "so many things tie back to israel from our research though" | Reply to a third party, about MiaLab. [Original](https://x.com/Blackwellboy/status/2107098880416665679) |
 | 14 October, 11:36 | "i can get my agent to run through every single post you have defended him on, despite the overwhelming evidence of foul play. Idc if he has a vagina lmao." | Reply listing Ash and MiaLab. [Original](https://x.com/Blackwellboy/status/2110333853357461765) |
 | 5 December, 15:29 | "his next donation is a crowd fun to break blackwellboys legs hahaha" | Reply to a third party. The only threat described anywhere in the record, written by him. [Original](https://x.com/Blackwellboy/status/2129236746043023375) |
