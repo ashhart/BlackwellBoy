@@ -1,13 +1,5 @@
 # BlackwellBoy's public conduct and claims
 
-BlackwellBoy posts about local AI systems, benchmarks, and model builds. His website describes his work as independent AI systems testing and deployment engineering and advertises independent claim verification. This repository records his public statements about Ash Hart and MiaLab and checks them against original posts and GitHub records. Every quoted post links to its original on X. Times are UTC. [BlackwellBoy's public website](https://blackwellboy.github.io/) · [X profile](https://x.com/Blackwellboy) · [Ash Hart's response article](BlackwellBoy-response-article.md)
-
-## His public conduct
-
-The review identified 63 distinct posts with a negative remark or allegation about an identifiable target in 103 selected case posts. Fourteen concern Ash, 35 concern MiaLab, and 23 concern other people or accounts, with overlap. [Post-by-post count](evidence/blackwellboy-target-counts.md) · [Verbatim record](evidence/blackwellboy-counted-posts-verbatim.md)
-
-On 7 December the text of all 3,173 indexed posts was retrieved and searched. The posts that show how he conducts himself are collected, verbatim and in date order, in [His conduct, in his own words](evidence/his-conduct-in-his-own-words.md). The strongest of them, abuse first:
-
 | Published | What he wrote | Context |
 | --- | --- | --- |
 | 5 December, 14:55 | "youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out." | To a friend of Ash's who had pushed back on being called part of a swarm. [Original](https://x.com/Blackwellboy/status/2129228190736625788) |
@@ -22,6 +14,13 @@ On 7 December the text of all 3,173 indexed posts was retrieved and searched. Th
 | 11 November, 08:56 | "I already called one fraud out another big one may be coming which is linked" | Reply to a third party, 24 days before the accusations against Ash. [Original](https://x.com/Blackwellboy/status/2120440567830339710) |
 | 7 December, 02:03 | "we have been monitoring all the zombie accounts pop up and taking down account names, we've flushed out so many." | Reply listing Ash. [Original](https://x.com/Blackwellboy/status/2129758790237241631) |
 | 7 December, 14:28 | "Open the replies on his post and click the profiles backing him. 👀 Check their history. Check their likes. Check their subs" | Posted after this repository was published, with a screenshot of a third party's paid subscriptions to Ash and MiaLab. [Original](https://x.com/Blackwellboy/status/2129946064837054539) |
+
+BlackwellBoy posts about local AI systems, benchmarks, and model builds. His website describes his work as independent AI systems testing and deployment engineering and advertises independent claim verification. This repository records his public statements about Ash Hart and MiaLab and checks them against original posts and GitHub records. Every quoted post links to its original on X. Times are UTC. [BlackwellBoy's public website](https://blackwellboy.github.io/) · [X profile](https://x.com/Blackwellboy) · [Ash Hart's response article](BlackwellBoy-response-article.md)
+
+## His public conduct
+The review identified 63 distinct posts with a negative remark or allegation about an identifiable target in 103 selected case posts. Fourteen concern Ash, 35 concern MiaLab, and 23 concern other people or accounts, with overlap. [Post-by-post count](evidence/blackwellboy-target-counts.md) · [Verbatim record](evidence/blackwellboy-counted-posts-verbatim.md)
+
+On 7 December the text of all 3,173 indexed posts was retrieved and searched. The posts that show how he conducts himself are collected, verbatim and in date order, in [His conduct, in his own words](evidence/his-conduct-in-his-own-words.md). The strongest of them, abuse first:
 
 | Published | What he wrote | Context |
 | --- | --- | --- |
