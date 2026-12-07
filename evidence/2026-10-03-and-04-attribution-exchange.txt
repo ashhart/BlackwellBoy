@@ -1,0 +1,134 @@
+[Third-party X handles and names are redacted as @[redacted] and [name]. Third-party post links use X's /i/status/ form.]
+
+Public X posts in the October attribution discussion
+Recorded in Chrome on 7 December 2026
+
+Account = @[redacted]
+Original = https://x.com/i/status/2106202308690489543
+Published UTC = 2026-10-03T01:58:56Z
+
+I see 
+@MiaAI_lab
+ UNFOLLOWED me. I didn't say nothing about "her" or about the situated that happened today. I've caught Mia copying from my REPOs with no Credit I've NEVER said anything about it publicly. But with the way this person is moving now I see I gotta pay attention.
+
+https://x.com/i/status/2106202308690489543/photo/1
+
+Account = @MiaAI_lab
+Original = https://x.com/MiaAI_lab/status/2106643830325858592
+Published UTC = 2026-10-04T07:13:23Z
+
+I will address this once and move on.
+
+I'm Mia. This account is me. This is my real name. And no, I don't share my face publicly ANYWHERE, because I don't want that on the internet for everyone. Some people here on X know exactly who I am and how I look like. I'm not interested in sharing that with the whole world. 
+
+zurih is my husband's GitHub. Sometimes we work on the same stuff, which is why that name shows up in an old clone link and in a few scripts.
+
+
+@[redacted]
+ is not me. He already said so.
+
+Cesarus85 is not my GitHub account. I don't own Cesarus85, I didn't create it, and I don't control it. 
+[name] said his own agent cloned a repo.
+
+Now for the credit complaints. IF there were missing credits, of ANY sort, or ANY kind, the ONLY reason it ever happened was an agent writing a lot of my README and CREDITS text. If it left people's names off or buried them at the bottom, that was NOT intentional. No one messaged me on any of these to correct it.
+
+People like 
+@[redacted]
+, 
+@[redacted]
+, 
+@[redacted]
+ and others can individually confirm I message them before I publish recipes that use ANY of their work. That's how I work.
+
+That being said, I should have triple-checked the credits myself after the agent finished, and that will happen from now on. The credit errors are fixed and properly attributed now.
+
+On the book I'm selling that some seem to be disturbed by - I remind you this is a FREE market. You are not obligated to buy or pay for ANYTHING if you don't want to.
+
+I'm disappointed to see people I once respected, and had constructive conversations with, posted hit pieces on me without ever reaching out or asking for a response from me. None of that happened.
+
+Now, back to building.
+
+
+Account = @Blackwellboy
+Original = https://x.com/Blackwellboy/status/2106653141685154268
+Published UTC = 2026-10-04T07:50:23Z
+
+This is not a rebuttal. It is a cleanup statement.
+
+You are not disproving the trail. 
+You are confirming pieces of it one by one and trying to downgrade each one into an innocent explanation.
+
+zurih was in the history? husband
+credits were missing? agent
+credits were buried? agent
+repos matched? [name] agent
+attribution got fixed after people called it out? oversight
+book monetisation? free market
+criticism? hit piece
+
+At some point "every single receipt has an innocent explanation" stops being a rebuttal and starts looking like a script.
+
+And the credit excuse is the weakest part.
+
+You cant just demand prominent attribution from other people, quote license clauses at forks, then suddenly become helpless in your own repos because an agent wrote the README.
+
+That aint consistency...thaat is one standard for everyone else and another for yourself.
+
+And this is not one missing name.
+
+People are now showing:
+byte identical files
+
+authors disappearing from history
+
+rehosted models
+
+credits buried hundreds of lines down
+
+original creators reduced to "informed"
+
+Then after it blows up, suddenly credits are being "fixed".
+
+That doesnt  erase the history lol it confirms there was something to fix...
+
+And the "nobody messaged me" line is bullshit too.
+
+Public attribution should not depend on every original creator personally knocking on your door asking not to be buried...if the work came from them CREDIT them properly from the start.
+
+Simple.
+
+The funniest part is that this statement still does not answer the hardest questions.
+
+Why did 31 files match 
+@[redacted]
+  byte for byte?
+Why was his role softened to "informed"?
+Why were creators named deep in READMEs while Mia branding stayed front and center?
+Why were repos and credits being changed after people started auditing them?
+Why does attribution suddenly become "agent error" only when the missing credit benefits you?
+
+Those are the questions.
+
+Everything else in that statement is noisey bs. 
+
+And no, "my husband", "my agent", "[name]'s agent" is not evidence it is a story after you pretended it was a "nothing burger" as all of your AI Bot swarm have been pushing on everyones posts, so go ddamn obvious.
+
+You want this finished?
+
+Show the source trail.
+Show the permissions.
+Show the commit provenance.
+Show the attribution history.
+Show the receipts that contradict the public evidence.
+
+Until then, this is not a debunk.
+
+It is an explanation for why the receipts keep existing.
+
+
+Account = @Blackwellboy
+Original = https://x.com/Blackwellboy/status/2106704388417040702
+Published UTC = 2026-10-04T11:14:01Z
+
+When I say bot it covers things like an account that is likely controlled by the same person, and that person runs many accounts, not saying it’s just some auto reply robot. Also this account admitted to screenshotting our group chats to Mia. So it’s probably Mia anyway
+
