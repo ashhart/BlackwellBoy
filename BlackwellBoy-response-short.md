@@ -16,7 +16,7 @@ Here is what is actually true.
 
 **The threat.** In a group chat I told him he had messed with the wrong person and invited him to meet me and go through his claims. That is the message. He can post it. I asked him publicly for a video call or a meeting in person. He refused. [My offer](https://x.com/ashxhart/status/2129888692596793524) · [His refusal](https://x.com/Blackwellboy/status/2129389460941148190)
 
-**The pattern.** I am not the first. Anyone who disagrees with him gets called a bot, a zombie or a Russian. He has been doing it since October. The people he has called bots include a developer who has been on X since 2009, a hardware reviewer with 19,000 posts, an author who has been coding for 40 years, and one of the best-known developers in local AI. Between them they have over 100,000 posts. The full record, every post with its timestamp and original link, is here: [BlackwellBoy accused me of a crime. This is all he has.](BlackwellBoy-response-article.md)
+**The pattern.** I am not the first. Anyone who disagrees with him gets called a bot, a zombie or a Russian. He has been doing it since October. The people he has called bots include a developer who has been on X since 2009, a hardware reviewer with 19,000 posts, an author who has been coding for 40 years, and one of the best-known developers in local AI. Between them they have over 100,000 posts. The full record, every post with its timestamp and original link, is here: [The racism, the abuse and the accusations. BlackwellBoy, in his own words.](BlackwellBoy-response-article.md)
 
 BlackwellBoy, name the payment. Name the person I conned. Name the accounts. Post the message. Or take it all back where people saw it, and apologise.
 
