@@ -10,6 +10,18 @@ Nine days earlier he had told his followers that BLACKFOLD, the DeepSeek build h
 
 What follows is his own record. Every quote is linked to the original post. Read it and decide who has been manufacturing a story.
 
+## How he talks about people
+
+He uses where people come from as evidence. To a friend of mine, a Russian, who had objected to being called part of a swarm: "youre russian huh can tell by the smiley faces… thats how i can smell yall out." About Mia: "mia chinese spy ?" and "Not Indian though 😂". About the whole affair, on 5 October: "so many things tie back to israel from our research though." That is three nationalities used as evidence in two months. [Russian](https://x.com/Blackwellboy/status/2129228190736625788) · [Chinese](https://x.com/Blackwellboy/status/2129223437378064858) · [Indian](https://x.com/Blackwellboy/status/2110215293721354549) · [Israel](https://x.com/Blackwellboy/status/2107098880416665679)
+
+It is how he has talked about Mia for months. 14 October: "FTMC..FCK THAT MIA CNT." 20 October: "Stop sucking Mia's dick you pleb." 9 November: "Such a peasant. Keep sucking Mia's dick." [14 October](https://x.com/Blackwellboy/status/2110323457275936971) · [20 October](https://x.com/Blackwellboy/status/2112378512388857990) · [9 November](https://x.com/Blackwellboy/status/2119672634900357494)
+
+On 5 December someone proposed a livestream, him and me, same audience, evidence on the table. His reply: "Only if both bend mia over on camera." I said yes to the stream. His reply: "Like I said, only if you two are bending mia over." That is his answer to being asked to defend his claims in public. [First reply](https://x.com/Blackwellboy/status/2129245405703782614) · [My offer](https://x.com/ashxhart/status/2129247297020338407) · [Second reply](https://x.com/Blackwellboy/status/2129249255445737885)
+
+![Screenshot of BlackwellBoy's 14 October X reply naming Mia](images/Fk-that-mia-cnt.png)
+
+Of 103 of his posts I reviewed, 63 contain an insult, a sexual remark or an unsupported allegation about a named person. Every one is archived with its timestamp and original link in the [evidence repository](README.md). On 7 December I retrieved the text of all 3,173 posts in his public index and collected the ones that show his conduct, verbatim and dated, in [one file](evidence/his-conduct-in-his-own-words.md). This is the man asking you to take his word on who is honest.
+
 ## He built on my engine, and he thanked me for it, for two months
 
 | Date (UTC) | His words |
@@ -80,6 +92,12 @@ On 14 October he wrote that Mia "literally controls hundreds of X accounts." Hun
 
 That is the method. Anyone who agrees with him is a genuine person with a brain. Anyone who does not is a zombie, a bot, or a Russian. Then he counts them and calls it a network. He is not exposing a machine for manufacturing agreement. He is running one, and the only input it needs is someone telling him he is wrong.
 
+He has told his audience where the expertise comes from. 5 October: "its funny because when i had these rzns running pkr bots they were this fucking dumb too." 4 October, in a long reply: "I know russians that run bot swarms, so its pretty easy for me to pick up." 5 December, to a friend of mine: "youre russian huh can tell by the smiley faces, i had a team of russians i worked with on similar things, you see, thats how i can smell yall out." He has also told them what he does with the names. 7 December: "we have been monitoring all the zombie accounts pop up and taking down account names, we've flushed out so many." [5 October](https://x.com/Blackwellboy/status/2107133725754740754) · [4 October](https://x.com/Blackwellboy/status/2106654835076632999) · [5 December](https://x.com/Blackwellboy/status/2129228190736625788) · [7 December](https://x.com/Blackwellboy/status/2129758790237241631)
+
+His own definition of a swarm is a burst of identical replies. On 1 October he posted the same nine-word reply to eleven accounts in three minutes. On 6 December he posted the same 48-word paragraph, beginning "The concern is distorted signals", to four accounts in ten minutes. By his test, the swarm is him. [1 October, first](https://x.com/Blackwellboy/status/2105704618055668076) · [1 October, eleventh](https://x.com/Blackwellboy/status/2105705310480703754) · [6 December, first](https://x.com/Blackwellboy/status/2129528426700923154) · [6 December, fourth](https://x.com/Blackwellboy/status/2129530844620718506)
+
+He has conceded the test twice. 6 October: "Bot is the wrong word, they are just stale but likely human operated accounts." 6 December: "95% of the people defending this are zombie accounst, I can be wrong." The same day he said he had "done like 3 posts on this im pretty sure well mia ash bs etc. in total." His account published 312 posts and replies on the subject between 2 October and 7 December. All of them are indexed. [6 October](https://x.com/Blackwellboy/status/2107274199186424076) · [6 December](https://x.com/Blackwellboy/status/2129610750830469358) · ["3 posts"](https://x.com/Blackwellboy/status/2129610132170699236) · [Every post, in his own words](evidence/his-conduct-in-his-own-words.md)
+
 ## He contradicted his own article in thirteen days
 
 In September he was telling people to follow Mia. Her recipes, he wrote, "scale across a cluster beautifully." His 2 October article on the MiaLab repository contains this sentence: "The important part is not pretending this tells us which direction anything moved." The next day, asked about it, he wrote that deleted repositories "proves it beyond doubt." He named no repository. Thirteen days after his own caveat he wrote: "MIA IS A FRAUD. HE is a man using zombie accounts to prop up his work, his stolen and copied work." Same evidence. His own caveat, abandoned the moment it got in the way. On 5 December he added "mia chinese spy ?" to the pile. [17 September](https://x.com/Blackwellboy/status/2100603354498097493) · [2 October article](https://x.com/Blackwellboy/article/2106038669224333463) · [3 October](https://x.com/Blackwellboy/status/2106219717937836251) · [15 October](https://x.com/Blackwellboy/status/2110640311089365069) · [5 December](https://x.com/Blackwellboy/status/2129223437378064858)
@@ -98,21 +116,15 @@ On 6 December he wrote that I "lost his mind in the dgx spark group and threaten
 
 He had messed with the wrong person. The wrong person is the one who writes everything down, links every post, and asks you to defend it to his face. I made the same offer in public: a video call or a meeting in person. His answer was "lol , a video call with ash? I have already had video calls with him bud 😂. That doesn't change the facts." A man holding a threat from me would post the threat. He posts the claim, and declines the meeting. [My offer](https://x.com/ashxhart/status/2129888692596793524) · [His answer](https://x.com/Blackwellboy/status/2129389460941148190)
 
-## What he said when offered a debate
-
-On 5 December someone proposed a livestream, him and me, same audience, evidence on the table. His reply: "Only if both bend mia over on camera." I said yes to the stream. His reply: "Like I said, only if you two are bending mia over." That is his answer to being asked to defend his claims in public. [First reply](https://x.com/Blackwellboy/status/2129245405703782614) · [My offer](https://x.com/ashxhart/status/2129247297020338407) · [Second reply](https://x.com/Blackwellboy/status/2129249255445737885)
-
-It is how he has talked about Mia for months. 14 October: "FTMC..FCK THAT MIA CNT." 20 October: "Stop sucking Mia's dick you pleb." 9 November: "Such a peasant. Keep sucking Mia's dick." [14 October](https://x.com/Blackwellboy/status/2110323457275936971) · [20 October](https://x.com/Blackwellboy/status/2112378512388857990) · [9 November](https://x.com/Blackwellboy/status/2119672634900357494)
-
-![Screenshot of BlackwellBoy's 14 October X reply naming Mia](images/Fk-that-mia-cnt.png)
-
-Of 103 of his posts I reviewed, 63 contain an insult, a sexual remark or an unsupported allegation about a named person. Every one is archived with its timestamp and original link in the [evidence repository](README.md). This is the man asking you to take his word on who is honest.
-
 ## The money
 
 On 3 November I reported that donors had given £24,000 in under 24 hours and that it had covered the 512 GB Mac Studio I use for TensorFold work, with further direct donations going to other hardware. Since then I have paid for compute other people used, given people access to cloud subscriptions, made payments and donations to others, and given away a graphics card. The money in is already public on my support page: the Mac Studio fund, a $15,000 contribution from one named supporter that bought a machine with an RTX 5090, a laptop and $1,000 in credits from AMD, and API access from NaiveAI. Anyone who donated is entitled to ask me where their money went. I have offered to open my bank records live and walk through them, line by line, and I am putting the ledger of money in and money out in the public record, with the receipts. That offer stands. [Support page](https://tensorfold.dev/support) · [Fundraiser update](https://x.com/ashxhart/status/2117670643923870092) · [My offer](https://x.com/ashxhart/status/2129888692596793524) · [Ledger](evidence/fundraiser-ledger.md)
 
 BlackwellBoy has not asked to see a single record. He wrote "money laundering" and shrugged.
+
+He has told his audience what sits behind the word. 6 December, 01:39: "Someone actually did an audit of the money discussions he had and none of it lined up I'll have to find it." 6 December, 11:34: "I actually dug a lot deeper and made a lot more connections and followed a money audit." Someone else's audit that he cannot find became his own in ten hours. Nobody has seen it. [01:39](https://x.com/Blackwellboy/status/2129390355816870393) · [11:34](https://x.com/Blackwellboy/status/2129539911950999610)
+
+He also wrote the only threat in this whole record. 5 December, 15:29, to a third party: "his next donation is a crowd fun to break blackwellboys legs hahaha." I never said it. He did, as a joke, and then told his followers I had threatened him. [Original](https://x.com/Blackwellboy/status/2129236746043023375)
 
 He is right that accusations with no evidence have a name. Accusing a named person of a crime, in writing, to an audience, with nothing behind it, has a name too. I have kept the record.
 
