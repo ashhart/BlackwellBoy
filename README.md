@@ -14,7 +14,7 @@
   </tr>
 </table>
 
-**Quick links:** [At-a-Glance Scorecard](#at-a-glance-what-he-accuses-others-of-vs-his-own-public-record) · [Key Visual Receipts](#key-visual-receipts) · [8 Dec Cropped DM](#latest-8-december-cropped-dm--block) · [Four 30-Second Receipts](#four-things-any-builder-or-ai-company-can-verify-in-30-seconds) · [His Claims Against Ash](#his-claims-against-ash--and-what-the-records-show) · [Full Article](BlackwellBoy-response-article.md) · [Short Version](BlackwellBoy-response-short.md) · [All 394 Conduct Posts](evidence/his-conduct-in-his-own-words.md) · [GitHub & Wallet Audit](evidence/blackwellboy-github-and-funding-audit.md)
+**Quick links:** [At-a-Glance Scorecard](#at-a-glance-what-he-accuses-others-of-vs-his-own-public-record) · [In His Own Words (Visual Receipts)](#in-his-own-words-live-visual-receipts) · [8 Dec Cropped DM](#latest-8-december-cropped-dm--block) · [Four 30-Second Receipts](#four-things-any-builder-or-ai-company-can-verify-in-30-seconds) · [His Claims Against Ash](#his-claims-against-ash--and-what-the-records-show) · [Full Article](BlackwellBoy-response-article.md) · [Short Version](BlackwellBoy-response-short.md) · [All 394 Conduct Posts](evidence/his-conduct-in-his-own-words.md) · [GitHub & Wallet Audit](evidence/blackwellboy-github-and-funding-audit.md)
 
 ---
 
@@ -22,16 +22,18 @@
 
 | What he accuses others of | What his own verified public record shows |
 | --- | --- |
-| **Bots & rapid PR bursts** (*"3 PRs in 60s = a switch being flipped"*) | His own GitHub opened **3 Zig PRs in 5 seconds** on `bertholomus/TensorFold` (`#32`–`#34`, part of 6 items across 4 repos in 29s + follow-ups **1s apart**), **4 Rust/CUDA issues in 4s** (`REXL3#90`–`#93`), **11 repo PRs merged in 75s**, and **5 PRs closed in 1s** on 8 Dec — plus his CoinTelegraph RSS-to-LLM X bot, **`500 GUNTHY` Gunbot** trading-bot license, poker-botting with Russians, and 2021–2022 `"BOT ACCOUNT"` spam. |
-| **AI-built code & `"opus 5"`** (*"All written by AI"*) | **`404` `Co-Authored-By: Claude`** commits (`347` `Claude Opus`), **`119` `Codex`** mentions, **100% Claude commits** on his new Dec 6–8 repos (`qwen4-be-spark` `16/16`, `qwen4-be-5090` `4/4`), live 8 Dec `claude-projects-attribution` tags, caught typing **`@codex address that feedback`** in public on [`vllm#55692`](https://github.com/vllm-project/vllm/pull/55692) (rejected by the bot), and a 22 Apr admission: **`"I’m not a coder"`**. |
-| **"Professionalism"** (tagging **AMD**, **NVIDIA** & `@dhh`) | Still-live **`"White power 👊"`**, **`"I’d rather march with nazis"`**, **`"Need a Salem Muslim hunt."`**, **`"Muslim dogs"`**, **`"You look like an Indian , cover yourself asap"`**, **`"Literally, never trust a women."`**, unredacted N-word, **Wayback Holocaust-denial & *Mein Kampf* RTs**, **client NVIDIA DGX B300 floor photos under an `"ironclad"` NDA**, **`7/9` jailbroken HF models** (stripping NVIDIA's Nemotron refusals), and claiming **`8× 3090s`** to `@nvidia` 22 hours before posting **`4× 3090s`**. |
-| **`"ZERO BULLS**T"` independent verification** | His own 8 Dec PRs admit **Jinja2 SSTI RCE**, **fail-open empty allowlist**, and broken `--verify` (`minefield#243`), **no-auth Docker startup (`serve started without a key`)** and unread Engram slice mode (`BLACKFOLD#4`), a verifier printing **`PASS` over zero files** (`8f505336`), a **91% AI-audit false-positive rate**, **`0 / 422` (`0.0%`)** sourced reasons in `hf-vanished`, and a PR closed as **`"a 4k-line FI 0.7 / TP4 file dump"`** (`vcruz305/...#7`). |
+| **"Professionalism"** (tagging **AMD**, **NVIDIA** & `@dhh`) | Still-live **`"White power 👊"`**, **`"I’d rather march with nazis"`**, **`"Need a Salem Muslim hunt."`**, **`"Muslim dogs"`**, **`"You look like an Indian , cover yourself asap"`**, **`"Jews go the DEWs"`**, **`"New porn = China destroying mosques. 🕌"`**, **`"Literally, never trust a women."`**, unredacted N-word, **Wayback Holocaust-denial & *Mein Kampf* RTs**, **client NVIDIA DGX B300 floor photos under an `"ironclad"` NDA**, and **`7/9` jailbroken HF models** (stripping NVIDIA's own Nemotron safety refusals). |
 | **"Money laundering", `"conning people"` & `"the crypto ways"`** | Operated ~7 years as **`@SlimTradeyBaby`** before renaming 6–7 Jul 2026; self-verified **`maxgas.eth`** (`2,376` txs across 10 chains) farmed `577` StrongBlock payouts (*`"don’t tell me it ain’t a ponzi 😂"`*), **dumped `PLAYMATES` into USDC 25h after `"PUMP THEM NODES, GG!"`** (`$29,071+` Avalanche cash-outs), slipped into **`"sharing our WLs"`** 3 days before a 15-tweet `@hiveinvestments` Ponzi shill thread, and claimed `"Turned $20K into $2.5M"` **57h after** losing his last `$5K`. |
+| **AI-built code & `"opus 5"`** (*"I build the inference you all run on"*) | Admitted **`"I’m not a coder"`** (22 Apr), deleted `"TensorFold's native Zig engine"` to repost it 5m 22s later as **`"My native Zig engine"`**, logged **`404` `Co-Authored-By: Claude`** commits (`347` `Claude Opus`, `100%` of commits in his Dec 6–8 repos) + **`119` `Codex`** mentions, and was caught typing **`@codex address that feedback`** in public on [`vllm#55692`](https://github.com/vllm-project/vllm/pull/55692) (rejected by the bot). |
+| **Bots & rapid PR bursts** (*"3 PRs in 60s = a switch being flipped"*) | His own GitHub opened **3 Zig PRs in 5 seconds** on `bertholomus/TensorFold` (`#32`–`#34`, part of 6 items across 4 repos in 29s + follow-ups **1s apart**), **4 Rust/CUDA issues in 4s** (`REXL3#90`–`#93`), **11 repo PRs merged in 75s**, and **5 PRs closed in 1s** on 8 Dec — plus his CoinTelegraph RSS-to-LLM X bot, **`500 GUNTHY` Gunbot** trading-bot license, poker-botting with Russians, and 2021–2022 `"BOT ACCOUNT"` spam. |
+| **`"ZERO BULLS**T"` independent verification** | His own 8 Dec PRs admit **Jinja2 SSTI RCE**, **fail-open empty allowlist**, and broken `--verify` (`minefield#243`), **no-auth Docker startup (`serve started without a key`)** and unread Engram slice mode (`BLACKFOLD#4`), a verifier printing **`PASS` over zero files** (`8f505336`), a **91% AI-audit false-positive rate**, **`0 / 422` (`0.0%`)** sourced reasons in `hf-vanished`, and a PR closed unmerged as **`"a 4k-line FI 0.7 / TP4 file dump"`** (`vcruz305/...#7`). |
 | **`"OSINT / dox / threat"`** (8 Dec cropped DM) | Blocked Ash right before posting a cropped DM (cutting out his own preceding N-word/baby-kicking jokes and Ash's zero-threat clarification), after declaring on 3 Oct that public-repo/public-link dossiers are **`"not a dox"`** and **`"not stalking"`**. |
 
 ---
 
-## Key visual receipts
+## In his own words: live visual receipts
+
+Every screenshot below is **still live on `@Blackwellboy`** (captured 8 December 2026) — the same account tagging AMD and NVIDIA about "professionalism":
 
 <table>
   <tr>
@@ -40,15 +42,15 @@
   </tr>
   <tr>
     <td><img src="images/2025-10-14-salem-muslim-hunt.png" width="420" alt="BlackwellBoy 14 Oct 2025: Need a Salem Muslim hunt"></td>
-    <td><img src="images/2026-09-07-vllm-codex-feedback.png" width="420" alt="Blackwellboy on vllm#55692: @codex address that feedback rejected by bot"></td>
+    <td><img src="images/2025-08-12-muslim-dogs.png" width="420" alt="BlackwellBoy 12 Aug 2025: Muslim dogs"></td>
   </tr>
   <tr>
-    <td><img src="images/2026-05-27-8x-3090-beg-nvidia.png" width="420" alt="BlackwellBoy 27 May 2026: claiming 8x 3090s while asking Nvidia to be a reviewer"></td>
-    <td><img src="images/2026-05-28-4x-3090-24h-later.png" width="420" alt="BlackwellBoy 28 May 2026: 4x RTX 3090 graphic posted 22 hours later"></td>
+    <td><img src="images/2025-10-12-indian-cover-yourself.png" width="420" alt="BlackwellBoy 12 Oct 2025: You look like an Indian, cover yourself asap"></td>
+    <td><img src="images/2025-10-05-nword-slur.png" width="420" alt="BlackwellBoy 5 Oct 2025: unredacted N-word and homophobic slur"></td>
   </tr>
   <tr>
-    <td><img src="images/2022-03-01-hive-our-wls.png" width="420" alt="BlackwellBoy 1 Mar 2022: @hiveinvestments is sharing our WLs 3 days before 15-tweet Ponzi shill thread"></td>
-    <td><img src="images/2026-10-22-my-native-zig-engine.png" width="420" alt="BlackwellBoy 22 Oct 2026: My native Zig engine posted 5m 22s after deleting TensorFold credit"></td>
+    <td><img src="images/2026-04-13-china-mosques.png" width="420" alt="BlackwellBoy 13 Apr 2026: New porn = China destroying mosques"></td>
+    <td><img src="images/2026-03-02-jews-dews.png" width="420" alt="BlackwellBoy 2 Mar 2026: Jews go the DEWs"></td>
   </tr>
 </table>
 
@@ -68,14 +70,10 @@ On **8 December (`14:42 UTC`)**, `@Blackwellboy` **blocked Ash Hart on X right a
 
 ### 1. Live 2025–2026 hate speech, misogyny & Wayback-verified Holocaust-denial / *Mein Kampf* retweets
 
-**Still live on `@Blackwellboy` (all screenshots captured 8 December 2026):**
-- **`"White power 👊"`** — [22 Mar 2025 (`1903457040955326967`)](https://x.com/Blackwellboy/status/1903457040955326967)
-- **`"I’d rather march with nazis than lbgt , Muslims all crazy people."`** — [15 Oct 2025 (`1978486389898666082`)](https://x.com/Blackwellboy/status/1978486389898666082)
-- **`"Need a Salem Muslim hunt."`** & **`"Muslim dogs"`** — [14 Oct 2025 (`1978224212243567003`)](https://x.com/Blackwellboy/status/1978224212243567003) · [12 Aug 2025 (`1955060988966998141`)](https://x.com/Blackwellboy/status/1955060988966998141)
-- **`"You look like an Indian , cover yourself asap"`** & the **unredacted N-word** — [12 Oct 2025 (`1977507913351798984`)](https://x.com/Blackwellboy/status/1977507913351798984) · [5 Oct 2025 (`1974778913340752364`)](https://x.com/Blackwellboy/status/1974778913340752364)
-- **`"Jews go the DEWs"`** & **`"Muslims if gaslighting was a sport."`** — [2 Mar 2026 (`2028373831426195799`)](https://x.com/Blackwellboy/status/2028373831426195799) · [18 Aug 2025 (`1957236608769622157`)](https://x.com/Blackwellboy/status/1957236608769622157)
+**More still-live posts on `@Blackwellboy` (beyond the 8 screenshots above):**
+- **`"become 3rd world because of Islam. They destroy everything they touch."`** — [7 Apr 2026 (`2041423662780469479`)](https://x.com/Blackwellboy/status/2041423662780469479)
+- **`"Muslims if gaslighting was a sport."`** — [18 Aug 2025 (`1957236608769622157`)](https://x.com/Blackwellboy/status/1957236608769622157)
 - **`"Literally, never trust a women."`** & **`"Bitch, stay inside and play with your cats. Apologist filth. Zzz."`** — [13 Aug 2025 (`1955448328591908896`)](https://x.com/Blackwellboy/status/1955448328591908896) · [16 Oct 2025 (`1978758250804752706`)](https://x.com/Blackwellboy/status/1978758250804752706) *(plus `"This could be any Asian omg"`, [7 May 2022](https://x.com/Blackwellboy/status/1522854926321618944))*
-- **`"New porn = China destroying mosques. 🕌"`** & **`"become 3rd world because of Islam. They destroy everything they touch."`** — [13 Apr 2026 (`2043549542839361791`)](https://x.com/Blackwellboy/status/2043549542839361791) · [7 Apr 2026 (`2041423662780469479`)](https://x.com/Blackwellboy/status/2041423662780469479) ([screenshot](images/2026-04-07-islam-3rd-world.png))
 - **`"An app like tinder where you can swipe left or right to deport Muslims"`** — posted 6 Apr 2026, **deleted by him on 7 December** hours after this repo published it ([`2040975179233563093`](https://x.com/Blackwellboy/status/2040975179233563093))
 
 **Wayback Machine Twitter API v2 JSON retweets (`author_id: "865405352"` / `@SlimTradeyBaby`):**
@@ -85,66 +83,50 @@ On **8 December (`14:42 UTC`)**, `@Blackwellboy` **blocked Ash Hart on X right a
 
 <table>
   <tr>
-    <td><img src="images/2025-08-12-muslim-dogs.png" width="420" alt="BlackwellBoy 12 Aug 2025: Muslim dogs"></td>
-    <td><img src="images/2025-10-12-indian-cover-yourself.png" width="420" alt="BlackwellBoy 12 Oct 2025: You look like an Indian, cover yourself asap"></td>
-  </tr>
-  <tr>
-    <td><img src="images/2025-10-05-nword-slur.png" width="420" alt="BlackwellBoy 5 Oct 2025: unredacted N-word and homophobic slur"></td>
-    <td><img src="images/2026-03-02-jews-dews.png" width="420" alt="BlackwellBoy 2 Mar 2026: Jews go the DEWs"></td>
-  </tr>
-  <tr>
-    <td><img src="images/2026-04-13-china-mosques.png" width="420" alt="BlackwellBoy 13 Apr 2026: New porn = China destroying mosques"></td>
-    <td><img src="images/2025-08-18-muslims-gaslighting.png" width="420" alt="BlackwellBoy 18 Aug 2025: Muslims if gaslighting was a sport"></td>
-  </tr>
-  <tr>
-    <td><img src="images/2025-08-13-never-trust-women.png" width="420" alt="BlackwellBoy 13 Aug 2025: Literally, never trust a women"></td>
+    <td><img src="images/2026-04-07-islam-3rd-world.png" width="420" alt="BlackwellBoy 7 Apr 2026: become 3rd world because of Islam"></td>
     <td><img src="images/2025-10-16-bitch-play-with-cats.png" width="420" alt="BlackwellBoy 16 Oct 2025: Bitch, stay inside and play with your cats"></td>
+  </tr>
+  <tr>
+    <td><img src="images/2025-08-18-muslims-gaslighting.png" width="420" alt="BlackwellBoy 18 Aug 2025: Muslims if gaslighting was a sport"></td>
+    <td><img src="images/2025-08-13-never-trust-women.png" width="420" alt="BlackwellBoy 13 Aug 2025: Literally, never trust a women"></td>
   </tr>
 </table>
 
 ---
 
-### 2. Renamed from `@SlimTradeyBaby`, `"I'm not a coder"`, hardware flips & 5G rants
+### 2. Renamed from `@SlimTradeyBaby` in July 2026 & admitted `"I'm not a coder"`
 
 - **Nearly 7 years as `@SlimTradeyBaby`:** He mocked accounts that *"renamed in 2026"* and sneered at *"crypto tags in his name"* ([`2106342243368087763`](https://x.com/Blackwellboy/status/2106342243368087763)). Expanding `t.co` media links proves his account was **`@SlimTradeyBaby`** from Aug 2019 until renaming to **`@Blackwellboy` on 6–7 July 2026** ([last `@SlimTradeyBaby` redirect](https://x.com/Blackwellboy/status/2074158666878710226) → [first `@Blackwellboy` redirect](https://x.com/Blackwellboy/status/2074453546888777780)).
 - **`"I’m not a coder"` (`22 Apr 2026`):** Six months before claiming *"I build the inference you all run on"*, he literally wrote **`"I’m not a coder and hit little issues constantly."`** ([`2046895032414982238`](https://x.com/Blackwellboy/status/2046895032414982238)).
-- **April `$60/mo` poverty → May `8× 3090` → `4× 3090` flip in 22 hours:** On 18 Apr he told `@elonmusk` **`"I can’t afford $60+ a month in Aus!"`** ([`2045469573584130285`](https://x.com/Blackwellboy/status/2045469573584130285)) and on 29 Apr wrote **`"Wish I could afford one card or a spark 😂"`** ([`2049300964801454160`](https://x.com/Blackwellboy/status/2049300964801454160) · [screenshot](images/2026-04-29-wish-afford-spark.png)). Four weeks later (`27 May`), he asked `@nvidia` to be a reviewer claiming **`"8x 3090s and a dgx spark"`** ([`2059527475789811970`](https://x.com/Blackwellboy/status/2059527475789811970)) — then **22 hours later (`28 May`)** posted a rig diagram showing **`4x RTX 3090`** ([`2059854590334681400`](https://x.com/Blackwellboy/status/2059854590334681400), matching his HF bio of `4× 3090` + `1× 3090 Ti`) and 3 weeks later claimed **`"5 dgx sparks now"`** ([`2068233824295965097`](https://x.com/Blackwellboy/status/2068233824295965097)).
-- **Old-GPU & anti-science flips:** On 20 Jun he praised 2017 GPUs (`"Cards from 2017 still in the fight. Respect."`, [`2068240381846949949`](https://x.com/Blackwellboy/status/2068240381846949949)) — 4 months before mocking Mia's followers as *"gpu's from the stone age"*. He also claimed 5G was killing *"animals and wildlife... around the world"* to `@Optus` ([`1196974528808669184`](https://x.com/Blackwellboy/status/1196974528808669184)) and asked `@OpenAI` about `"doctor/government/WHO slop?"` ([`2076295043409911952`](https://x.com/Blackwellboy/status/2076295043409911952)).
+- **Couldn't afford `$60/mo` or a single Spark in April → exaggerated `8× 3090s` to `@nvidia` in May:** On 18 Apr he told `@elonmusk` **`"I can’t afford $60+ a month in Aus!"`** ([`2045469573584130285`](https://x.com/Blackwellboy/status/2045469573584130285)) and on 29 Apr wrote **`"Wish I could afford one card or a spark 😂"`** ([`2049300964801454160`](https://x.com/Blackwellboy/status/2049300964801454160) · [screenshot](images/2026-04-29-wish-afford-spark.png)). Four weeks later (`27 May`), he asked `@nvidia` to be a reviewer claiming **`"8x 3090s"`** ([`2059527475789811970`](https://x.com/Blackwellboy/status/2059527475789811970) · [screenshot](images/2026-05-27-8x-3090-beg-nvidia.png)) — then **22 hours later** listed **`4× 3090s`** ([`2059854590334681400`](https://x.com/Blackwellboy/status/2059854590334681400) · [screenshot](images/2026-05-28-4x-3090-24h-later.png)).
 
 <table>
   <tr>
     <td><img src="images/2026-04-22-not-a-coder.png" width="420" alt="BlackwellBoy 22 Apr 2026: I'm not a coder and hit little issues constantly"></td>
     <td><img src="images/2026-04-18-cant-afford-60-grok.png" width="420" alt="BlackwellBoy 18 Apr 2026: I can't afford $60+ a month in Aus for Grok"></td>
   </tr>
-  <tr>
-    <td><img src="images/2026-06-20-2017-cards-respect.png" width="420" alt="BlackwellBoy 20 Jun 2026: Cards from 2017 still in the fight. Respect."></td>
-    <td><img src="images/2019-11-20-optus-5g-wildlife.png" width="420" alt="BlackwellBoy 20 Nov 2019: 5G killing animals and wildlife around the world"></td>
-  </tr>
 </table>
 
 ---
 
-### 3. `404` Claude commits, `@codex` on `vllm`, flagship security bugs, NDA floor photos & fake forensics
+### 3. Engine theft, `404` Claude commits, `@codex` on `vllm`, flagship security bugs, NDA floor photos & fake forensics
 
 - **Deleted & rebranded Ash's engine in 5 minutes:** On 22 Oct (`18:17:06Z`), he posted a thread naming **`"TensorFold's native Zig engine"`** ([Wayback `2113333841435992257`](https://web.archive.org/web/20261022181706/https://twitter.com/Blackwellboy/status/2113333841435992257)), deleted it, and reposted it **5m 22s later** as **`"My native Zig engine"`** ([`2113335191511196055`](https://x.com/Blackwellboy/status/2113335191511196055)) — while the graphic inside still reads `merged into TensorFold`.
-- **His own automated GitHub bursts (`3 PRs in 5 seconds` & `5 PRs closed in 1 second`):** After calling 3 PRs in 60 seconds *"a switch being flipped"*, his own account opened **6 issues/PRs across 4 external repos in 29s** on 20 Oct — including **3 Zig PRs on `bertholomus/TensorFold` (`#32`–`#34`) in 5 seconds** (`22:00:59Z`, `22:01:02Z`, `22:01:04Z`) + follow-ups **1s apart** — plus **4 Rust/CUDA issues in 4s** (`REXL3#90`–`#93`), **3 PRs in 53s** (`REXL3#173`–`#175`, all closed unmerged 4h later), **11 repo PRs merged in 75s** (21 Nov), and **5 PRs closed in 1 second** (`hermes-minefield`, 8 Dec `16:52:34Z`).
-- **`404` `Co-Authored-By: Claude` commits (`347` `Claude Opus`) + `119` `Codex` mentions + `@codex` rejection on `vllm`:** Full GitHub Commit Search across his repos records **`404` Claude commits** (including `100%` of commits in his Dec 6–8 repos `qwen4-be-spark` `16/16` and `qwen4-be-5090` `4/4`, plus **`51` Claude Opus 5.5 commits on 8 Dec alone** and live `claude-projects-attribution` PR tags). On upstream [`vllm-project/vllm#55692`](https://github.com/vllm-project/vllm/pull/55692) (zero human reviews in 3 months), after the Codex bot caught a P1 bug, he publicly commented **`@codex address that feedback`** — and was rejected by the bot 13 seconds later. His [`TheTom/offlabel#19`](https://github.com/TheTom/offlabel/pull/19) reviews also open with `*Drafted with AI assistance (Claude)*`.
-- **Bugs & maintainer pushback across his external PRs:** [`bertholomus/TensorFold#43`](https://github.com/bertholomus/TensorFold/pull/43) (`"Not run on the GB10"`) introduced a **use-after-free segfault** (`Job.reported`); [`TensorFold#36`](https://github.com/bertholomus/TensorFold/pull/36) admitted `"not run on a device"` while checking off `"No AI attribution lines"`; [`vcruz305/DeepSeek...#7`](https://github.com/vcruz305/DeepSeek-V4.1-Flash-EXL3-DGX-Spark-recipe/pull/7) was closed unmerged as **`"a 4k-line FI 0.7 / TP4 file dump"`**; and [`vcruz305/vllm-exl3#14`](https://github.com/vcruz305/vllm-exl3/pull/14) reproduced a **`"caller-level ownership hole"`**.
-- **Critical defects inside his own flagship "verification" & deployment repos:**
-  - [`BLACKFOLD#4`](https://github.com/Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2/pull/4) (8 Dec): admits Docker silently started his server **without an API key** (*"Before, Docker silently created a directory there and the serve started without a key"*), `engram_slice.py` shipped a copy mode the pinned commit `6366d2c` **doesn't even read**, truncated tables passed `--check`, and replies without token IDs could `PASS`.
-  - [`model-serving-minefield#243`](https://github.com/Blackwellboy/model-serving-minefield/pull/243) (8 Dec): fixes **Jinja2 SSTI RCE**, a **fail-open empty allowlist**, symlink/path-confinement bugs, a broken `--verify` flag, and unearned `CLEAN`/`PASS` verdicts; earlier commit [`8f505336`](https://github.com/Blackwellboy/model-serving-minefield/commit/8f505336) admitted his verifier printed `PASS` / exit `0` having opened **zero files**, and [`#82`](https://github.com/Blackwellboy/model-serving-minefield/pull/82) deleted his public `mining/` staging folder for privacy.
-  - [`hf-vanished`](https://github.com/Blackwellboy/hf-vanished/blob/main/data/analytics.json): preaches **`"Correlation ≠ causation"`** in its README while its *"forensic layer for source-backed reasons"* sits at **`0` sourced reasons out of `422`** (`known_reason_rate: 0.0`).
+- **`404` `Co-Authored-By: Claude` commits (`347` `Claude Opus`) + `119` `Codex` mentions + `@codex` rejection on `vllm`:** Full GitHub Commit Search across his repos records **`404` Claude commits** (`100%` of commits in his Dec 6–8 repos `qwen4-be-spark` `16/16` and `qwen4-be-5090` `4/4`, plus **`51` Claude Opus 5.5 commits on 8 Dec alone** and live `claude-projects-attribution` PR tags). On upstream [`vllm-project/vllm#55692`](https://github.com/vllm-project/vllm/pull/55692) (zero human reviews in 3 months), after the Codex bot caught a P1 bug, he publicly typed **`@codex address that feedback`** — and was rejected by the bot 13 seconds later. His [`TheTom/offlabel#19`](https://github.com/TheTom/offlabel/pull/19) reviews also open with `*Drafted with AI assistance (Claude)*`.
+- **His own automated GitHub bursts (`3 PRs in 5 seconds` & `5 PRs closed in 1 second`):** After calling 3 PRs in 60 seconds *"a switch being flipped"*, his own account opened **6 issues/PRs across 4 external repos in 29s** on 20 Oct — including **3 Zig PRs on `bertholomus/TensorFold` (`#32`–`#34`) in 5 seconds** (`22:00:59Z`, `22:01:02Z`, `22:01:04Z`, [screenshot](images/2026-10-20-tensorfold-prs-list.png)) + follow-ups **1s apart** — plus **4 Rust/CUDA issues in 4s** (`REXL3#90`–`#93`), **11 repo PRs merged in 75s** (21 Nov), and **5 PRs closed in 1 second** (`hermes-minefield`, 8 Dec `16:52:34Z`).
+- **Bugs & maintainer pushback across his external PRs:** [`bertholomus/TensorFold#43`](https://github.com/bertholomus/TensorFold/pull/43) (`"Not run on the GB10"`) introduced a **use-after-free segfault** (`Job.reported`); [`TensorFold#36`](https://github.com/bertholomus/TensorFold/pull/36) admitted `"not run on a device"` while checking off `"No AI attribution lines"`; [`vcruz305/DeepSeek...#7`](https://github.com/vcruz305/DeepSeek-V4.1-Flash-EXL3-DGX-Spark-recipe/pull/7) was closed unmerged as **`"a 4k-line FI 0.7 / TP4 file dump"`** ([screenshot](images/2026-09-15-vcruz-4k-file-dump.png)); and [`vcruz305/vllm-exl3#14`](https://github.com/vcruz305/vllm-exl3/pull/14) reproduced a **`"caller-level ownership hole"`**.
+- **Critical security & verification bugs inside his own flagship repos:** [`BLACKFOLD#4`](https://github.com/Blackwellboy/DeepSeek-V4.1-Flash-1017-BLACKFOLD-TP2/pull/4) (8 Dec) admits Docker silently started his server **without an API key** (*"Before, Docker silently created a directory there and the serve started without a key"*) and `engram_slice.py` shipped a mode the pinned engine commit `6366d2c` **doesn't even read**; [`model-serving-minefield#243`](https://github.com/Blackwellboy/model-serving-minefield/pull/243) (8 Dec) fixes **Jinja2 SSTI RCE**, a **fail-open empty allowlist**, symlink/path-confinement bugs, and a broken `--verify` flag; commit [`8f505336`](https://github.com/Blackwellboy/model-serving-minefield/commit/8f505336) admitted his verifier printed `PASS` / exit `0` over **zero files**; and [`hf-vanished`](https://github.com/Blackwellboy/hf-vanished/blob/main/data/analytics.json) sits at **`0` sourced reasons out of `422`** (`known_reason_rate: 0.0`).
 - **Posted client NVIDIA DGX B300 floor photos under an `"ironclad"` NDA (`30 May – 1 Jun 2026`):** His consulting site pitches B200/B300 deployment work, yet he posted floor photos of a client's **"early production frontier cluster"** to farm X followers ([`2060536329461711175`](https://x.com/Blackwellboy/status/2060536329461711175) · [`2060606066472489420`](https://x.com/Blackwellboy/status/2060606066472489420) · [floor photo](images/2026-05-30-b300-floor-racks.png)) while admitting **`"NDA is ironclad on the operator & site"`** ([`2060736167881113921`](https://x.com/Blackwellboy/status/2060736167881113921)) and **`"Little bit of hardware porn is as good as I can do"`** ([`2060745698937864352`](https://x.com/Blackwellboy/status/2060745698937864352)).
 - **`7/9` Hugging Face uploads are jailbroken / abliterated models & inflated contributor counts:** Includes stripping NVIDIA's own Nemotron refusals (`Boltbreaker-Nemotron-3.5-74B-A9B-NF4`), while gated `BLACKFOLD` sits at `14` downloads and `NIGHTFALL` has `0`. Meanwhile `blackwellboy.github.io` advertises `"19 outside contributors credited"` on `model-serving-minefield`, where GitHub records only **8 actual outside code contributors**.
 - **Accidentally pasted a private group-chat DM straight into his public reply (`5 Dec`):** Pasted **`"Black, the image in the left is shared by Mia, it is full screen and 170 kb. the image in the right is shared by Ash, its a cut but bigger resolution and has 200 Kb"`** verbatim ([`2129225044446564383`](https://x.com/Blackwellboy/status/2129225044446564383)) — and the numbers are backwards: Mia's original is `942 × 2048` (`109,841 B`) and Ash's is smaller at `942 × 1535` (`86,500 B`).
 
 <table>
   <tr>
-    <td><img src="images/2026-10-20-tensorfold-prs-list.png" width="420" alt="Blackwellboy's 8 PRs on bertholomus/TensorFold including #32-#34 opened in 5 seconds"></td>
-    <td><img src="images/2026-12-08-blackfold-pr4-no-auth.png" width="420" alt="BLACKFOLD#4 admitting Docker started serve without API key and pinned engine ignores engram_first_row"></td>
+    <td><img src="images/2026-10-22-my-native-zig-engine.png" width="420" alt="BlackwellBoy 22 Oct 2026: My native Zig engine"></td>
+    <td><img src="images/2026-09-07-vllm-codex-feedback.png" width="420" alt="Blackwellboy on vllm#55692: @codex address that feedback rejected by bot"></td>
   </tr>
   <tr>
-    <td><img src="images/2026-09-15-vcruz-4k-file-dump.png" width="420" alt="vcruz305 closing Blackwellboy's PR #7 as a 4k-line file dump"></td>
+    <td><img src="images/2026-12-08-blackfold-pr4-no-auth.png" width="420" alt="BLACKFOLD#4 admitting Docker started serve without API key and pinned engine ignores engram_first_row"></td>
     <td><img src="images/2026-12-05-black-group-chat-paste.png" width="420" alt="BlackwellBoy 5 Dec 2026: Accidental copy-paste of private group-chat message"></td>
   </tr>
   <tr>
@@ -165,22 +147,24 @@ On **8 December (`14:42 UTC`)**, `@Blackwellboy` **blocked Ash Hart on X right a
 
 <table>
   <tr>
-    <td><img src="images/2024-11-27-rss-llm-bot.png" width="420" alt="BlackwellBoy 27 Nov 2024: CoinTelegraph RSS-to-LLM crypto bot post"></td>
-    <td><img src="images/2026-10-05-rzns-pkr-bots.png" width="420" alt="BlackwellBoy 5 Oct 2026: when i had these rzns running pkr bots"></td>
-  </tr>
-  <tr>
     <td><img src="images/2021-09-04-aint-a-ponzi.png" width="420" alt="BlackwellBoy 4 Sep 2021: don't tell me it ain't a ponzi"></td>
     <td><img src="images/2022-02-03-pump-them-nodes.png" width="420" alt="BlackwellBoy 3 Feb 2022: PUMP THEM NODES, GG!"></td>
   </tr>
   <tr>
+    <td><img src="images/2022-03-01-hive-our-wls.png" width="420" alt="BlackwellBoy 1 Mar 2022: @hiveinvestments is sharing our WLs"></td>
     <td><img src="images/2022-03-04-hive-ponzi-sustainability.png" width="420" alt="BlackwellBoy 4 Mar 2022: Hive Investments perpetual sustainability"></td>
-    <td><img src="images/2022-02-15-bot-account-2022.png" width="420" alt="BlackwellBoy 15 Feb 2022: This is a BOT account"></td>
   </tr>
   <tr>
     <td><img src="images/2024-11-24-lost-everything-5k.png" width="420" alt="BlackwellBoy 24 Nov 2024: lost everything ($5K)"></td>
     <td><img src="images/2024-11-26-turned-20k-into-2-5m.png" width="420" alt="BlackwellBoy 26 Nov 2024: Turned $20K into $2.5M"></td>
   </tr>
+  <tr>
+    <td><img src="images/2024-11-27-rss-llm-bot.png" width="420" alt="BlackwellBoy 27 Nov 2024: CoinTelegraph RSS-to-LLM crypto bot post"></td>
+    <td><img src="images/2026-10-05-rzns-pkr-bots.png" width="420" alt="BlackwellBoy 5 Oct 2026: when i had these rzns running pkr bots"></td>
+  </tr>
 </table>
+
+*(Additional screenshots in `images/`: [2022 `"BOT ACCOUNT"` spam](images/2022-02-15-bot-account-2022.png), [2019 5G wildlife rant](images/2019-11-20-optus-5g-wildlife.png), and [Jun 2026 `"Cards from 2017... Respect"`](images/2026-06-20-2017-cards-respect.png).)*
 
 ---
 
